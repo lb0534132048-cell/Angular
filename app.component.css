@@ -1,0 +1,10 @@
+.main {
+  direction: rtl;
+  text-align: center;
+  font-family: Arial;
+  padding: 30px;
+}
+
+h1 {
+  color: #2457a7;
+}

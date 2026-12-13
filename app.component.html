@@ -1,0 +1,19 @@
+<div class="main">
+
+  <h1>מערכת ניהול העסק</h1>
+
+  @if (permission === '') {
+
+    <h2>טוען הרשאות...</h2>
+
+  } @else if (permission === 'manager') {
+
+    <app-annual-summary></app-annual-summary>
+
+  } @else if (permission === 'secretary') {
+
+    <app-customers-list></app-customers-list>
+
+  }
+
+</div>

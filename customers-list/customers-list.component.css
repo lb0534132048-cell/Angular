@@ -1,0 +1,16 @@
+.customers {
+  direction: rtl;
+  text-align: center;
+  padding: 30px;
+  font-family: Arial;
+}
+
+.customer {
+  display: flex;
+  justify-content: space-between;
+  background: #eef4ff;
+  padding: 18px;
+  margin: 12px auto;
+  max-width: 450px;
+  border-radius: 10px;
+}

@@ -1,0 +1,10 @@
+<div class="customers">
+  <h1>רשימת הלקוחות</h1>
+
+  @for (customer of customers; track customer.name) {
+    <div class="customer">
+      <strong>{{customer.name}}</strong>
+      <span>{{customer.phone}}</span>
+    </div>
+  }
+</div>
